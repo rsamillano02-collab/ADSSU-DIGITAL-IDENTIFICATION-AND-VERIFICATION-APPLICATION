@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="phGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="76" fill="#FFFFFF" stroke="url(#phGold)" stroke-width="4"/>
+  <circle cx="80" cy="80" r="70" fill="#0B3B24" stroke="#D97706" stroke-width="1.5"/>
+  <!-- Sun with 8 rays -->
+  <circle cx="80" cy="80" r="18" fill="#FBBF24" stroke="#D97706" stroke-width="1.5"/>
+  <!-- 3 Stars -->
+  <polygon points="80,24 82,30 88,30 83,34 85,40 80,36 75,40 77,34 72,30 78,30" fill="#FBBF24"/>
+  <polygon points="36,110 38,116 44,116 39,120 41,126 36,122 31,126 33,120 28,116 34,116" fill="#FBBF24"/>
+  <polygon points="124,110 126,116 132,116 127,120 129,126 124,122 119,126 121,120 116,116 122,116" fill="#FBBF24"/>
+  <!-- Rays -->
+  <line x1="80" y1="52" x2="80" y2="44" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="80" y1="108" x2="80" y2="116" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="52" y1="80" x2="44" y2="80" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="108" y1="80" x2="116" y2="80" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,1135 @@
+/**
+ * ADSSU DIGITAL IDENTIFICATION AND VERIFICATION APPLICATION
+ * Institutional Theme & Styles
+ * Agusan del Sur State University (ADSSU) - Official Branding
+ * https://main.adssu.edu.ph/
+ */
+
+:root {
+  --adssu-primary: #0b7c23;      /* ADSSU Official Green */
+  --adssu-primary-dark: #064e3b; /* Deep University Forest Green */
+  --adssu-secondary: #308a00;    /* University Green Accent */
+  --adssu-accent: #f59e0b;       /* University Gold */
+  --adssu-accent-dark: #d97706;  /* Deep Gold */
+  --adssu-gold-light: #fef3c7;   /* Pale Gold / Cream */
+  --adssu-dark: #0f172a;         /* Deep Slate */
+  --adssu-light: #f8fafc;        /* Off-white */
+  --adssu-border: #e2e8f0;
+  --adssu-sidebar-width: 270px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #334155;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* University Navbar */
+.navbar-adssu {
+  background: linear-gradient(135deg, #064e3b 0%, #0b7c23 100%);
+  border-bottom: 3px solid var(--adssu-accent);
+}
+
+.navbar-adssu .navbar-brand {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar-adssu .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  transition: all 0.2s ease;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+}
+
+.navbar-adssu .nav-link:hover,
+.navbar-adssu .nav-link.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: inset 0 -2px 0 var(--adssu-accent);
+}
+
+/* Hero Section with Visible Official ADSSU Gate Background (Sharp, vibrant university gate) */
+.hero-adssu {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.18) 0%, rgba(15, 23, 42, 0.45) 100%),
+              url('../images/adssu_gate_bg.jpg') center 40%/cover no-repeat;
+  color: #ffffff;
+  padding: 3.25rem 0 3.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-seal-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  transition: transform 0.25s ease;
+}
+
+.hero-seal-img:hover {
+  transform: scale(1.05);
+}
+
+.hero-badge-tag {
+  font-size: 0.88rem;
+  letter-spacing: 0.4px;
+}
+
+.hero-univ-title {
+  font-family: 'Montserrat', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 2.35rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+}
+
+.hero-univ-sub {
+  font-size: 1rem;
+  line-height: 1.5;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-adssu::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #f59e0b, #fbbf24, #0b7c23, #f59e0b);
+}
+
+/* Glassmorphism search card on hero */
+.hero-search-card {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 16px;
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.35);
+}
+
+/* Login Page Visible Gate Background (Clean, sharp institutional portal) */
+.login-bg-overlay {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.20) 0%, rgba(15, 23, 42, 0.48) 100%),
+              url('../images/adssu_gate_bg.jpg') center 35%/cover no-repeat;
+  min-height: 100vh;
+}
+
+.login-auth-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+/* Feature & Stat Cards */
+.card-adssu {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* High-Contrast University Footer */
+footer.bg-dark {
+  background: #0b1320 !important;
+  color: #ffffff !important;
+}
+
+footer.bg-dark p,
+footer.bg-dark span,
+footer.bg-dark li,
+footer.bg-dark a {
+  color: #f8fafc !important;
+}
+
+footer.bg-dark a:hover {
+  color: #fbbf24 !important;
+  text-decoration: underline !important;
+}
+
+.card-adssu:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.08);
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 1.4rem;
+}
+
+/* Buttons */
+.btn-adssu {
+  background-color: var(--adssu-primary);
+  border-color: var(--adssu-primary);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.55rem 1.25rem;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.btn-adssu:hover,
+.btn-adssu:focus {
+  background-color: #064e3b;
+  border-color: #064e3b;
+  color: #ffffff;
+}
+
+.btn-adssu-gold {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  border: none;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0.55rem 1.25rem;
+  border-radius: 8px;
+  transition: all 0.2s;
+  box-shadow: 0 2px 6px rgba(217, 119, 6, 0.35);
+}
+
+.btn-adssu-gold:hover {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  color: #064e3b;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.45);
+}
+
+/* =====================================================================
+   UNIVERSAL LEFT SIDEBAR LAYOUT SYSTEM
+   Desktop (>=992px): Fixed left-docked sidebar, content pushed right
+   Mobile (<992px): Offcanvas left drawer + slim mobile top bar
+   ===================================================================== */
+
+/* App wrapper is ALWAYS flex-row so sidebar + content sit side by side */
+.app-wrapper {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* ---- DESKTOP: Fixed Left-Docked Sidebar (Strictly Vertical Scroll Only) ---- */
+@media (min-width: 992px) {
+  .app-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--adssu-sidebar-width);
+    max-width: var(--adssu-sidebar-width);
+    height: 100vh;
+    z-index: 1040;
+    background: linear-gradient(180deg, #064e3b 0%, #083c2e 100%);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 12px rgba(0, 0, 0, 0.12);
+    overflow: hidden !important; /* Outer shell never scrolls; inner nav list handles vertical scroll */
+  }
+
+  .app-content {
+    margin-left: var(--adssu-sidebar-width);
+    width: calc(100% - var(--adssu-sidebar-width));
+    flex-grow: 1;
+    padding: 1.75rem;
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  /* Desktop: backdrop is never needed */
+  .sidebar-backdrop { display: none !important; }
+}
+
+/* ---- Sidebar brand, nav links, shared styles (all breakpoints) ---- */
+.app-sidebar {
+  background: linear-gradient(180deg, #064e3b 0%, #083c2e 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden !important;
+}
+
+.app-sidebar .sidebar-brand {
+  padding: 1.1rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* Navigation List: Strictly Vertical Scrolling, Zero Horizontal Scroll */
+.sidebar-nav-scroll,
+.app-sidebar nav,
+.app-sidebar .nav {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  min-height: 0 !important;
+  max-height: 100% !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  flex: 1 1 auto !important;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+
+.app-sidebar .nav > * {
+  flex-shrink: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.sidebar-nav-scroll::-webkit-scrollbar,
+.app-sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.sidebar-nav-scroll::-webkit-scrollbar-track,
+.app-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-nav-scroll::-webkit-scrollbar-thumb,
+.app-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+}
+
+.sidebar-nav-scroll::-webkit-scrollbar-thumb:hover,
+.app-sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.app-sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  padding: 0.65rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  font-size: 0.88rem;
+  border-left: 4px solid transparent;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100% !important;
+  max-width: 100% !important;
+  flex-shrink: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.app-sidebar .nav-link span,
+.app-sidebar .nav-link div {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-sidebar .nav-link:hover,
+.app-sidebar .nav-link.active {
+  color: var(--adssu-accent);
+  background: rgba(255, 255, 255, 0.08);
+  border-left-color: var(--adssu-accent);
+}
+
+.app-content {
+  flex-grow: 1;
+  padding: 1.75rem;
+  overflow-y: auto;
+  max-width: 100%;
+}
+
+/* Badges & Status */
+.badge-status {
+  padding: 0.4em 0.8em;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-active { background-color: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; }
+.badge-expired { background-color: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+.badge-revoked { background-color: #fef2f2; color: #7f1d1d; border: 1px solid #fca5a5; }
+.badge-suspended { background-color: #ffedd5; color: #9a3412; border: 1px solid #fed7aa; }
+.badge-pending { background-color: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+
+/* Verification Result Box */
+.verify-result-card {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px -5px rgba(0, 0, 0, 0.12);
+  border: 2px solid transparent;
+}
+
+.verify-result-card.card-valid {
+  border-color: #10b981;
+}
+
+.verify-result-card.card-pending {
+  border-color: #f59e0b;
+}
+
+.verify-result-card.card-invalid {
+  border-color: #ef4444;
+}
+
+.verify-header-valid {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: white;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.verify-header-pending {
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  color: white;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.verify-header-invalid {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  color: white;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+/* Scanner High-Tech Viewport & Laser Animation */
+.scanner-container {
+  position: relative;
+  background: #000000;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  border: 2px solid rgba(16, 185, 129, 0.4);
+}
+
+/* Real-Time Live Optical Camera Viewport (Precision-Centered on All Devices) */
+.camera-live-wrapper {
+  background: #000000;
+  border: 2.5px solid #10b981;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 620px;
+  height: 420px;
+  margin: 0 auto;
+}
+
+@media (max-width: 767.98px) {
+  .camera-live-wrapper {
+    height: 380px !important;
+    max-width: 100% !important;
+    border-radius: 14px !important;
+  }
+}
+
+.camera-video-stream {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block;
+  background: #000000;
+}
+
+.camera-freeze-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  z-index: 6;
+  display: none;
+  background: #000000;
+}
+
+.camera-live-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #10b981;
+  display: inline-block;
+  box-shadow: 0 0 8px #10b981;
+  animation: livePulse 1.5s infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+/* Optical Targeting Reticle: Strictly Centered Directly on Real Camera View */
+.reticle-box {
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  width: 72% !important;
+  max-width: 320px !important;
+  height: 210px !important;
+  pointer-events: none !important;
+  z-index: 10;
+  transition: transform 0.25s ease;
+}
+
+@media (max-width: 767.98px) {
+  .reticle-box {
+    width: 80% !important;
+    max-width: 280px !important;
+    height: 190px !important;
+  }
+}
+
+.reticle-corner {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-color: #10b981;
+  border-style: solid;
+  pointer-events: none;
+  filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.8));
+  transition: all 0.25s ease;
+}
+
+.reticle-tl { top: 0; left: 0; border-width: 4px 0 0 4px; border-top-left-radius: 8px; }
+.reticle-tr { top: 0; right: 0; border-width: 4px 4px 0 0; border-top-right-radius: 8px; }
+.reticle-bl { bottom: 0; left: 0; border-width: 0 0 4px 4px; border-bottom-left-radius: 8px; }
+.reticle-br { bottom: 0; right: 0; border-width: 0 4px 4px 0; border-bottom-right-radius: 8px; }
+
+.reticle-box.state-locked .reticle-corner {
+  border-color: #f59e0b;
+  filter: drop-shadow(0 0 12px #f59e0b);
+}
+
+.reticle-box.state-success .reticle-corner {
+  border-color: #34d399;
+  filter: drop-shadow(0 0 16px #10b981);
+}
+
+.reticle-box.state-error .reticle-corner {
+  border-color: #ef4444;
+  filter: drop-shadow(0 0 14px #ef4444);
+}
+
+.reticle-box.state-blurry .reticle-corner {
+  border-color: #f97316;
+  filter: drop-shadow(0 0 12px #f97316);
+}
+
+/* High-Tech Animated Laser Line (Continuous Up-to-Down Scanning Guide Centered in Camera) */
+.camera-laser-line {
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #10b981 18%, #34d399 50%, #10b981 82%, transparent);
+  box-shadow: 0 0 18px 5px rgba(16, 185, 129, 0.95), 0 0 32px rgba(52, 211, 153, 0.7);
+  pointer-events: none;
+  border-radius: 4px;
+  animation: cameraLaserScan 2s ease-in-out infinite alternate;
+  z-index: 5;
+}
+
+.camera-laser-curtain {
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  height: 44px;
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.28) 0%, transparent 100%);
+  pointer-events: none;
+  animation: cameraCurtainScan 2s ease-in-out infinite alternate;
+  z-index: 4;
+}
+
+@keyframes cameraLaserScan {
+  0% { top: 2%; opacity: 0.8; }
+  50% { opacity: 1; }
+  100% { top: 96%; opacity: 0.8; }
+}
+
+@keyframes cameraCurtainScan {
+  0% { top: 2%; opacity: 0.7; }
+  50% { opacity: 0.95; }
+  100% { top: calc(96% - 40px); opacity: 0.7; }
+}
+
+/* In-Camera High-Tech HUD Result Drawer (Clean, Minimalist Overlay) */
+.in-camera-hud-result {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 35;
+  background: linear-gradient(180deg, rgba(11, 19, 32, 0.94) 0%, rgba(6, 78, 59, 0.97) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 3px solid #10b981;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 -12px 35px rgba(0, 0, 0, 0.7);
+  transform: translateY(105%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.22s ease;
+}
+
+.in-camera-hud-result.active {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Interactive Shutter / Capture Light Pulse Animation */
+.camera-capture-flash {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(16, 185, 129, 0.55) 0%, rgba(52, 211, 153, 0.25) 45%, transparent 75%);
+  pointer-events: none;
+  opacity: 0;
+  z-index: 30;
+  transition: opacity 0.08s ease-out;
+}
+
+.camera-capture-flash.active {
+  opacity: 1;
+  animation: captureFlashRing 0.42s ease-out forwards;
+}
+
+@keyframes captureFlashRing {
+  0% { opacity: 0.95; transform: scale(0.96); }
+  50% { opacity: 0.65; transform: scale(1.02); }
+  100% { opacity: 0; transform: scale(1); }
+}
+
+/* Futuristic Center Radar Pulse */
+.radar-sweep-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140px;
+  height: 140px;
+  margin-top: -70px;
+  margin-left: -70px;
+  border: 1px dashed rgba(16, 185, 129, 0.35);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: radarRotate 12s linear infinite;
+}
+
+@keyframes radarRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.reticle-box.state-capturing {
+  transform: translate(-50%, -50%) scale(0.96) !important;
+}
+
+.reticle-box.state-capturing .reticle-corner {
+  border-color: #10b981 !important;
+  filter: drop-shadow(0 0 20px #10b981) !important;
+}
+
+/* Captured Snapshot Preview */
+.captured-snapshot-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #10b981;
+  background: #0f172a;
+  position: relative;
+}
+
+.captured-snapshot-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  display: block;
+}
+
+.reticle-center-crosshair {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 24px;
+  height: 24px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+.reticle-center-crosshair::before,
+.reticle-center-crosshair::after {
+  content: '';
+  position: absolute;
+  background: #ffffff;
+}
+
+.reticle-center-crosshair::before {
+  top: 11px;
+  left: 0;
+  width: 24px;
+  height: 2px;
+}
+
+.reticle-center-crosshair::after {
+  top: 0;
+  left: 11px;
+  width: 2px;
+  height: 24px;
+}
+
+.scanner-laser {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #10b981 20%, #34d399 50%, #10b981 80%, transparent);
+  box-shadow: 0 0 14px 3px rgba(16, 185, 129, 0.8);
+  pointer-events: none;
+  z-index: 10;
+  animation: scanLaser 2s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
+}
+
+@keyframes scanLaser {
+  0% { top: 12%; opacity: 0.8; }
+  50% { opacity: 1; }
+  100% { top: 88%; opacity: 0.8; }
+}
+
+.scanner-crosshair {
+  position: absolute;
+  top: 15%;
+  bottom: 15%;
+  left: 15%;
+  right: 15%;
+  border: 2px dashed rgba(255, 255, 255, 0.35);
+  border-radius: 12px;
+  pointer-events: none;
+  z-index: 9;
+}
+
+/* Profile Photo Frame */
+.photo-avatar-lg {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.photo-avatar-card {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid var(--adssu-primary);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Scanner viewport */
+#qr-reader {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid var(--adssu-primary);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ---- MOBILE: Offcanvas Left Drawer (<992px) ---- */
+@media (max-width: 991.98px) {
+  .app-wrapper {
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  /* Offcanvas Sliding Drawer for Left Sidebar */
+  .app-sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 280px !important;
+    max-width: 85vw !important;
+    height: 100vh !important;
+    z-index: 1055 !important;
+    transform: translateX(-100%);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 4px 0 25px rgba(0, 0, 0, 0.35);
+    overflow: hidden !important;
+    overflow-x: hidden !important;
+  }
+
+  .app-sidebar.sidebar-open {
+    transform: translateX(0) !important;
+  }
+
+  /* Backdrop Dimmer Overlay */
+  .sidebar-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(2px);
+    z-index: 1050;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+
+  .sidebar-backdrop.show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .app-content {
+    margin-left: 0 !important;
+    width: 100% !important;
+    padding: 1.15rem 0.85rem;
+  }
+
+  .hero-adssu {
+    padding: 3rem 0 2rem;
+  }
+}
+
+/* ==========================================================================
+   PRINT SYSTEM: Hide Navigation, Show Content Full-Width
+   ========================================================================== */
+@media print {
+  .no-print,
+  .app-sidebar,
+  .sidebar-backdrop,
+  .navbar-adssu {
+    display: none !important;
+  }
+
+  .app-wrapper {
+    display: block !important;
+  }
+
+  .app-content {
+    margin-left: 0 !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .verify-result-card {
+    display: none !important;
+  }
+
+  .verify-print-certificate {
+    display: block !important;
+    max-width: 195mm !important;
+    margin: 0 auto !important;
+    padding: 6mm !important;
+    border: 1.5pt solid #064e3b !important;
+    border-radius: 6px !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    page-break-inside: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .verify-print-certificate table {
+    width: 100% !important;
+    font-size: 8.5pt !important;
+  }
+
+  .verify-print-certificate th,
+  .verify-print-certificate td {
+    padding: 4px 6px !important;
+    border-color: #cbd5e1 !important;
+  }
+}
+
+/* ==========================================================================
+   MOBILE VIEW POLISH & BALANCED PROPORTIONS (< 768px and < 576px)
+   Eliminates oversized elements, awkward line wraps, and layout clutter
+   ========================================================================== */
+
+/* Floating Mobile PWA Installation Banner */
+.pwa-mobile-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1045;
+  animation: slideUpBanner 0.35s ease-out;
+}
+
+@keyframes slideUpBanner {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@media (max-width: 991.98px) {
+  /* Balanced mobile header bar */
+  .navbar-adssu {
+    padding: 0.45rem 0.75rem !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  /* Dashboard content and spacing */
+  .app-content {
+    padding: 0.85rem 0.65rem !important;
+  }
+  
+  /* Prevent oversized cards */
+  .card {
+    border-radius: 12px !important;
+  }
+  
+  .card-body, .card.p-4 {
+    padding: 1rem !important;
+  }
+
+  /* Compact, Balanced High-Tech Camera Scanner on phones (no cut/cropped sides) */
+  .camera-live-wrapper {
+    height: auto !important;
+    min-height: 300px;
+    aspect-ratio: 3 / 4;
+    max-height: 62vh;
+    max-width: 100% !important;
+  }
+
+  .camera-video-stream,
+  .camera-freeze-canvas {
+    object-fit: contain !important;
+  }
+
+  .in-camera-hud-result {
+    padding: 0.65rem 0.75rem !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  /* 1. Hero Section Balanced Proportions */
+  .hero-adssu {
+    padding: 1.85rem 0.75rem 1.35rem !important;
+  }
+  
+  .hero-seal-img {
+    width: 56px !important;
+    height: 56px !important;
+    border-radius: 50% !important;
+    aspect-ratio: 1 / 1 !important;
+  }
+
+  .hero-badge-tag {
+    font-size: 0.68rem !important;
+    padding: 3px 9px !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  .hero-univ-title {
+    font-size: 1.30rem !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.3px !important;
+    margin-bottom: 0.4rem !important;
+  }
+
+  .hero-univ-sub {
+    font-size: 0.82rem !important;
+    line-height: 1.4 !important;
+    margin-bottom: 0.9rem !important;
+    opacity: 0.92;
+  }
+
+  /* 2. Hero Search Card on Mobile */
+  .hero-search-card {
+    padding: 0.85rem !important;
+    margin-bottom: 0.85rem !important;
+    border-radius: 14px !important;
+  }
+
+  .hero-search-card label {
+    font-size: 0.76rem !important;
+    margin-bottom: 0.35rem !important;
+  }
+
+  .hero-search-group .form-control {
+    font-size: 0.84rem !important;
+    padding: 0.5rem 0.75rem !important;
+    height: 42px !important;
+  }
+
+  .hero-search-group .btn {
+    font-size: 0.82rem !important;
+    padding: 0.5rem 0.85rem !important;
+    white-space: nowrap !important;
+  }
+
+  /* 3. Hero Quick Action Grid: Clean 3-Tile App Grid */
+  .hero-action-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 7px !important;
+    width: 100% !important;
+    max-width: 420px !important;
+    margin: 0 auto 0.75rem auto !important;
+  }
+
+  .hero-action-grid .btn {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0.60rem 0.25rem !important;
+    font-size: 0.70rem !important;
+    font-weight: 700 !important;
+    border-radius: 10px !important;
+    min-height: 54px !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+  }
+
+  .hero-action-grid .btn i {
+    font-size: 1.15rem !important;
+    margin-right: 0 !important;
+    margin-bottom: 4px !important;
+  }
+
+  .hero-install-btn {
+    font-size: 0.75rem !important;
+    padding: 0.4rem 0.85rem !important;
+  }
+
+  /* 4. Stats Counter Cards on Mobile (Balanced 2-per-row chips) */
+  .stat-card {
+    padding: 0.75rem 0.45rem !important;
+    border-radius: 12px !important;
+  }
+
+  .stat-card h3 {
+    font-size: 1.30rem !important;
+    font-weight: 800 !important;
+  }
+
+  .stat-card .stat-icon {
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 1rem !important;
+    margin-bottom: 0.35rem !important;
+    border-radius: 8px !important;
+  }
+
+  .stat-card span {
+    font-size: 0.68rem !important;
+  }
+
+  /* 5. College Cards on Mobile */
+  .col-md-6.col-lg-4 .card-adssu {
+    padding: 0.95rem !important;
+    border-radius: 12px !important;
+  }
+
+  .col-md-6.col-lg-4 .card-adssu h5 {
+    font-size: 0.95rem !important;
+  }
+
+  .col-md-6.col-lg-4 .card-adssu ul {
+    font-size: 0.78rem !important;
+    line-height: 1.4 !important;
+  }
+
+  /* 6. Gate Workflow on Mobile */
+  .workflow-steps-badge-container {
+    flex-direction: column !important;
+    gap: 6px !important;
+  }
+
+  .workflow-steps-badge-container .badge {
+    width: 100% !important;
+    padding: 0.5rem 0.75rem !important;
+    font-size: 0.78rem !important;
+    text-align: center !important;
+  }
+
+  /* 7. Tables on Mobile */
+  .table {
+    font-size: 0.80rem !important;
+  }
+
+  .table th, .table td {
+    padding: 0.45rem 0.35rem !important;
+  }
+
+  .login-auth-card {
+    border-radius: 14px;
+    margin: 0.5rem 0;
+  }
+
+  .login-auth-card .p-4 {
+    padding: 1.15rem !important;
+  }
+}
+
+/* Fluid responsive table handling */
+.table-responsive-adssu {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Modal Anti-Blink & Anti-Jitter System */
+body.modal-open {
+  padding-right: 0 !important;
+  overflow-y: auto !important;
+}
+
+.modal {
+  transition: none !important;
+}
+
+.modal-backdrop.show {
+  opacity: 0.5 !important;
+  transition: none !important;
+}
+
+/* Global scroll stability to prevent reflow jitter on modal open */
+html {
+  scrollbar-gutter: stable;
+}
+
+/* Fullscreen PWA standalone display enhancements */
+@media all and (display-mode: standalone) {
+  .navbar-adssu {
+    padding-top: env(safe-area-inset-top, 0);
+  }
+  body {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+}

@@ -1,0 +1,666 @@
+/**
+ * ============================================================================
+ * OFFICIAL ADSSU DIGITAL ID CARD SPECIFICATION & STYLES
+ * Agusan del Sur State University (ADSSU) - Bunawan, Agusan del Sur
+ * Authentic Replication of Official University Student & Faculty ID
+ * Formatted for CR-80 Standard PVC Card (54mm x 85.6mm / 340px x 540px)
+ * ============================================================================
+ */
+
+:root {
+  --adssu-card-green: #0c5c36;
+  --adssu-card-dark-green: #144931;
+  --adssu-card-gold: #f2b705;
+  --adssu-card-dark-gold: #ca8a04;
+  --adssu-card-text-dark: #0f172a;
+  --adssu-card-text-muted: #475569;
+  --adssu-card-border: #64748b;
+  --adssu-card-width: 340px;
+  --adssu-card-height: 540px;
+}
+
+/* 3D Flip Stage */
+.id-card-stage {
+  perspective: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1.5rem auto;
+  width: 100%;
+  max-width: 380px;
+}
+
+.id-card-flipper {
+  width: var(--adssu-card-width);
+  height: var(--adssu-card-height);
+  position: relative;
+  transition: transform 0.75s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  transform-style: preserve-3d;
+  cursor: pointer;
+  margin: 0 auto;
+}
+
+.id-card-flipper.flipped {
+  transform: rotateY(180deg);
+}
+
+.id-card-side {
+  width: var(--adssu-card-width);
+  height: var(--adssu-card-height);
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16), 0 4px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.id-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Static Card Back & Batch Print Card Back: No 3D transform so both front and back are clearly visible */
+.print-card-sheet .id-card-back,
+.batch-item .id-card-back,
+.static-card-back,
+.id-card-side.static-back {
+  transform: none !important;
+  backface-visibility: visible !important;
+  position: relative !important;
+}
+
+/* ==========================================================================
+   DOUBLE STRIPES (TOP & BOTTOM) - EXACT ADSSU SPECIFICATION
+   ========================================================================== */
+.adssu-stripes-top {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+.adssu-stripes-top .stripe-green {
+  height: 8px;
+  background: #0c5c36; /* Deep Official ADSSU Emerald */
+  width: 100%;
+}
+.adssu-stripes-top .stripe-gold {
+  height: 4px;
+  background: #f2b705; /* Official ADSSU Collegiate Gold */
+  width: 100%;
+}
+
+.adssu-stripes-bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+.adssu-stripes-bottom .stripe-gold {
+  height: 4px;
+  background: #f2b705; /* Official ADSSU Collegiate Gold */
+  width: 100%;
+}
+.adssu-stripes-bottom .stripe-green {
+  height: 8px;
+  background: #0c5c36; /* Deep Official ADSSU Emerald */
+  width: 100%;
+}
+
+/* ==========================================================================
+   FRONT SIDE OF OFFICIAL ADSSU ID (100% EXACT PHYSICAL CARD MATCH)
+   ========================================================================== */
+.real-id-front-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 16px 6px;
+  background: #ffffff;
+}
+
+.real-id-front-header .header-seal {
+  height: 42px;
+  width: auto;
+  max-width: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.real-id-front-header .header-text-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.real-id-front-header .univ-title-primary,
+.real-id-front-header .univ-title-secondary {
+  font-family: 'Cinzel', 'Times New Roman', 'Georgia', 'Garamond', serif !important;
+  font-weight: 700;
+  font-size: 13.5px;
+  line-height: 1.15;
+  color: #144931; /* Deep Pine / University Green from physical card */
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.real-id-front-header .title-cap {
+  font-size: 1.22em;
+  font-weight: 800;
+}
+
+/* Official Standard 2x2 Square ID Photo (1:1 Aspect Ratio, 150px x 150px) */
+.real-id-photo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 14px auto 10px;
+  width: 100%;
+}
+
+.real-id-photo {
+  width: 150px;
+  height: 150px;
+  min-width: 150px;
+  min-height: 150px;
+  max-width: 150px;
+  max-height: 150px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1.5px solid #3f3f46; /* Clean dark neutral border */
+  border-radius: 4px;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+
+/* Student / Member Identity */
+.real-id-info-container {
+  text-align: center;
+  padding: 0 12px;
+}
+
+.real-id-name {
+  font-family: 'Montserrat', 'Inter', -apple-system, sans-serif;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #1b4332; /* Exact dark forest green from physical card */
+  text-transform: uppercase;
+  letter-spacing: 0.35px;
+  line-height: 1.22;
+  margin-bottom: 2px;
+  word-break: break-word;
+}
+
+.real-id-number {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4b5563; /* Slate gray from physical card */
+  letter-spacing: 0.2px;
+  margin-bottom: 8px;
+}
+
+/* University President Signatory */
+.real-id-president-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: 12px;
+}
+
+.real-id-president-sig {
+  height: 36px;
+  max-width: 140px;
+  object-fit: contain;
+  margin-bottom: 1px;
+}
+
+.real-id-president-name {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+.real-id-president-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 8.5px;
+  color: #6b7280;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  text-transform: none; /* Title Case: University President */
+}
+
+/* ==========================================================================
+   BACK SIDE OF OFFICIAL ADSSU ID (100% EXACT PHYSICAL CARD MATCH)
+   ========================================================================== */
+.real-id-back-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 10px 18px 4px;
+  box-sizing: border-box;
+}
+
+/* QR Code Section (Printed cleanly, NO artificial border box) */
+.real-id-back-qr-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 6px auto 6px;
+}
+
+.real-id-back-qr-img {
+  width: 116px;
+  height: 116px;
+  object-fit: contain;
+  border: none !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  display: block;
+}
+
+/* Emergency Contact Section */
+.real-id-emergency-title {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  text-align: center;
+  font-size: 9.5px;
+  font-weight: 800;
+  color: #1b4332;
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.real-id-emergency-table {
+  width: 88%;
+  margin: 0 auto 6px;
+  border-collapse: collapse;
+  font-family: 'Inter', sans-serif;
+  font-size: 8.5px;
+  line-height: 1.4;
+}
+
+.real-id-emergency-table td {
+  padding: 1.5px 0;
+  vertical-align: top;
+}
+
+.real-id-emergency-table td.col-label {
+  width: 32%;
+  font-weight: 600;
+  color: #475569;
+}
+
+.real-id-emergency-table td.col-val {
+  width: 68%;
+  font-weight: 700;
+  color: #0f172a;
+  text-transform: uppercase;
+  word-break: break-word;
+}
+
+/* Reminders Section (Rounded geometric typeface matching physical card) */
+.real-id-reminders-box {
+  width: 100%;
+  margin: 4px auto 4px;
+}
+
+.real-id-reminders-title {
+  font-family: 'Montserrat', 'Inter', sans-serif;
+  font-weight: 800;
+  color: #1b4332;
+  font-size: 8.5px;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.real-id-reminders-list {
+  font-family: 'Nunito', 'Segoe UI', -apple-system, sans-serif;
+  font-size: 7.4px;
+  line-height: 1.34;
+  color: #334155;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.real-id-reminders-list li {
+  margin-bottom: 3px;
+}
+
+/* Student Signature Section */
+.real-id-signature-container {
+  width: 62%;
+  margin: 4px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.real-id-signature-img {
+  height: 28px;
+  max-width: 130px;
+  object-fit: contain;
+  margin-bottom: -2px;
+}
+
+.real-id-signature-line {
+  width: 100%;
+  height: 1px;
+  background: #334155;
+  margin: 0 0 2px;
+}
+
+.real-id-signature-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 7px;
+  font-weight: 700;
+  color: #475569;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* Validation Sticker Outline Pill */
+.real-id-validation-pill {
+  width: 55%;
+  height: 19px;
+  margin: 4px auto 8px;
+  border: 1.2px solid #94a3b8;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 6px;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   REALISTIC CLEAR ACRYLIC BADGE HOLDER & LANYARD SLEEVE (PHOTO-REALISTIC VIEW)
+   ========================================================================== */
+.badge-holder-case {
+  background: rgba(255, 255, 255, 0.45);
+  border: 3px solid rgba(255, 255, 255, 0.9);
+  border-radius: 22px;
+  padding: 14px 12px 12px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18), inset 0 0 0 1px rgba(255, 255, 255, 0.8), inset 0 0 14px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+  position: relative;
+  display: inline-block;
+  margin: 0 auto;
+}
+
+/* Acrylic Top Header with Lanyard Hole & Ring */
+.badge-holder-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.badge-holder-ring {
+  width: 20px;
+  height: 26px;
+  border: 3px solid #64748b;
+  border-radius: 10px;
+  margin-bottom: -7px;
+  z-index: 2;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25), inset 0 1px 2px rgba(255, 255, 255, 0.9);
+  background: linear-gradient(135deg, #e2e8f0 0%, #94a3b8 50%, #64748b 100%);
+}
+
+.badge-holder-slot {
+  width: 48px;
+  height: 14px;
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.18);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ==========================================================================
+   PRINT CARD SLOT & TRUE 1:1 PHYSICAL PVC SCALE SPECIFICATION
+   Standard ISO/IEC 7810 ID-1 (CR-80): 54.0mm x 85.6mm (2.125" x 3.370")
+   ========================================================================== */
+.print-card-slot {
+  width: var(--adssu-card-width);
+  height: var(--adssu-card-height);
+  position: relative;
+  display: inline-block;
+  border-radius: 14px;
+  overflow: visible;
+}
+
+.print-card-slot .id-card-side {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform: none;
+}
+
+/* Dedicated print-only sheet: hidden on screen, visible on print */
+.print-only-sheet {
+  display: none;
+}
+
+/* ==========================================================================
+   PRINT STYLES FOR HIGH-RESOLUTION PVC CARD PRINTING
+   ========================================================================== */
+@media print {
+  @page {
+    size: auto;
+    margin: 8mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Completely hide all screen preview containers, headers, nav, buttons, drawers */
+  .no-print,
+  .navbar,
+  .app-sidebar,
+  .mobile-admin-bar,
+  .sidebar-backdrop,
+  .screen-only-card-view,
+  .id-card-stage,
+  .btn,
+  .alert,
+  footer,
+  header {
+    display: none !important;
+  }
+
+  .app-wrapper,
+  .app-content {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    display: block !important;
+    width: 100% !important;
+  }
+
+  /* When printing, show the dedicated flat 2-sided print sheet at physical 1:1 scale */
+  .print-only-sheet {
+    display: block !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  /* Sheet container: Front and Back side-by-side with 8mm cut margin */
+  .batch-item,
+  .print-card-sheet {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 8mm !important;
+    justify-content: center !important;
+    align-items: flex-start !important;
+    page-break-inside: avoid !important;
+    margin: 0 auto 10mm auto !important;
+    width: auto !important;
+  }
+
+  /* Exact 1:1 physical CR-80 card slot (54.0mm x 85.6mm) */
+  .print-card-slot {
+    width: 54mm !important;
+    height: 85.6mm !important;
+    min-width: 54mm !important;
+    max-width: 54mm !important;
+    min-height: 85.6mm !important;
+    max-height: 85.6mm !important;
+    display: inline-block !important;
+    position: relative !important;
+    overflow: hidden !important;
+    border-radius: 3.18mm !important;
+    box-shadow: none !important;
+    border: 0.3mm solid #cbd5e1 !important;
+    page-break-inside: avoid !important;
+    margin: 0 !important;
+  }
+
+  /* The card retains its exact 340px x 540px layout and scales smoothly to 54mm */
+  .print-card-slot .id-card-side {
+    width: 340px !important;
+    height: 540px !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    transform: scale(0.60029) !important; /* 340px * 0.60029 = 204.1px = 54.0mm */
+    transform-origin: top left !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    overflow: hidden !important;
+    backface-visibility: visible !important;
+  }
+
+  /* Fallback for standalone .id-card-side printed directly */
+  .id-card-side:not(.print-card-slot .id-card-side) {
+    position: relative !important;
+    width: 54mm !important;
+    height: 85.6mm !important;
+    border-radius: 3.18mm !important;
+    box-shadow: none !important;
+    border: 0.35mm solid #94a3b8 !important;
+    page-break-inside: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    overflow: hidden !important;
+    transform: none !important;
+    margin: 0 4mm 6mm 0 !important;
+  }
+
+  .id-card-back {
+    transform: none !important;
+    position: relative !important;
+  }
+}
+
+/* ==========================================================================
+   MOBILE & VIEWPORT RESPONSIVENESS (SMARTPHONES & TABLETS)
+   Proportional scaling prevents cards from overflowing or overlapping on small screens
+   ========================================================================== */
+@media (max-width: 767.98px) {
+  .screen-only-card-view {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+    padding: 0 !important;
+  }
+  .screen-only-card-view .row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    justify-content: center !important;
+  }
+  .id-case-wrapper {
+    max-width: 100%;
+    margin: 0 auto;
+    display: inline-block;
+  }
+  .id-case-wrapper .badge-holder-case {
+    padding: 6px 4px 4px;
+    border-radius: 14px;
+  }
+  .screen-only-card-view .col-12 {
+    margin-bottom: 1rem;
+    padding: 0 !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .screen-only-card-view .id-case-wrapper,
+  .screen-only-card-view .id-card-side {
+    transform: scale(0.88);
+    transform-origin: top center;
+  }
+  .screen-only-card-view .id-case-wrapper {
+    margin-bottom: -55px;
+  }
+  .id-card-stage {
+    transform: scale(0.88);
+    transform-origin: top center;
+    margin-bottom: -55px;
+  }
+}
+
+@media (max-width: 410px) {
+  .screen-only-card-view .id-case-wrapper,
+  .screen-only-card-view .id-card-side {
+    transform: scale(0.80);
+    transform-origin: top center;
+  }
+  .screen-only-card-view .id-case-wrapper {
+    margin-bottom: -95px;
+  }
+  .id-card-stage {
+    transform: scale(0.80);
+    transform-origin: top center;
+    margin-bottom: -95px;
+  }
+}
+
+@media (max-width: 360px) {
+  .screen-only-card-view .id-case-wrapper,
+  .screen-only-card-view .id-card-side {
+    transform: scale(0.72);
+    transform-origin: top center;
+  }
+  .screen-only-card-view .id-case-wrapper {
+    margin-bottom: -135px;
+  }
+  .id-card-stage {
+    transform: scale(0.72);
+    transform-origin: top center;
+    margin-bottom: -135px;
+  }
+}

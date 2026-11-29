@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Ring -->
+  <circle cx="100" cy="100" r="96" fill="url(#greenGrad)" stroke="url(#goldGrad)" stroke-width="6"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#FDE68A" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+  <!-- Inner Gold Circle -->
+  <circle cx="100" cy="100" r="66" fill="#064E3B" stroke="url(#goldGrad)" stroke-width="4"/>
+
+  <!-- University Text Curve simulated -->
+  <path id="textCircle" d="M 24,100 A 76,76 0 1,1 176,100 A 76,76 0 1,1 24,100" fill="none"/>
+  <text fill="#FFFFFF" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="bold" letter-spacing="1.2">
+    <textPath href="#textCircle" startOffset="50%" text-anchor="middle">
+      ★ AGUSAN DEL SUR STATE UNIVERSITY ★
+    </textPath>
+  </text>
+  <text fill="#FCD34D" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="2">
+    <textPath href="#textCircle" startOffset="0%" text-anchor="middle">
+      PHILIPPINES
+    </textPath>
+  </text>
+
+  <!-- Central Shield / Emblems -->
+  <polygon points="100,48 135,62 135,110 100,138 65,110 65,62" fill="#0B3B24" stroke="url(#goldGrad)" stroke-width="3"/>
+  <line x1="100" y1="48" x2="100" y2="138" stroke="url(#goldGrad)" stroke-width="1.5"/>
+
+  <!-- Torch / Flame -->
+  <path d="M 100,58 Q 106,66 100,76 Q 94,66 100,58 Z" fill="#EF4444"/>
+  <path d="M 100,62 Q 103,68 100,74 Q 97,68 100,62 Z" fill="#FBBF24"/>
+  <!-- Torch Handle -->
+  <rect x="98" y="76" width="4" height="10" fill="#D97706"/>
+
+  <!-- Open Book -->
+  <path d="M 78,92 Q 100,86 100,98 Q 100,86 122,92 L 120,108 Q 100,102 100,112 Q 100,102 80,108 Z" fill="#F8FAFC" stroke="#D97706" stroke-width="1.5"/>
+  <line x1="100" y1="98" x2="100" y2="112" stroke="#D97706" stroke-width="1.5"/>
+
+  <!-- Gear Wheel -->
+  <circle cx="100" cy="120" r="8" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+  
+  <!-- Laurel / Rice Leaves Left & Right -->
+  <path d="M 72,118 Q 62,100 70,82" fill="none" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 128,118 Q 138,100 130,82" fill="none" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- ADSSU Banner Ribbon -->
+  <path d="M 60,150 L 140,150 L 132,162 L 100,166 L 68,162 Z" fill="url(#goldGrad)" stroke="#B45309" stroke-width="1"/>
+  <text x="100" y="161" fill="#064E3B" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="10" font-weight="900" text-anchor="middle" letter-spacing="1">ADSSU</text>
+</svg>
