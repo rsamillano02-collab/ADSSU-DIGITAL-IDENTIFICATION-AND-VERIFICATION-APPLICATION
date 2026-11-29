@@ -1,0 +1,56 @@
+{
+  "id": "./",
+  "name": "ADSSU Digital Identification and Verification Application",
+  "short_name": "ADSSU Digital ID",
+  "description": "Agusan del Sur State University Official Digital Identification and Gate Verification System",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "assets/images/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icons/icon-maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/images/icons/icon-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["education", "productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Verify ID",
+      "url": "./verify.php",
+      "description": "Verify an ADSSU student or faculty ID card"
+    },
+    {
+      "name": "Live Scanner",
+      "url": "./scan.php",
+      "description": "Open the optical camera scanner"
+    },
+    {
+      "name": "Register ID",
+      "url": "./apply_id.php",
+      "description": "Register institutional ADSSU ID"
+    }
+  ]
+}
